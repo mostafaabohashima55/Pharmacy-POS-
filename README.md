@@ -195,4 +195,4 @@ Pharmacy Mangment System/
 
 **Pharmacy POS Project** — ASP.NET Core MVC portfolio / demo application.
 
-For questions or contributions, open an issue or submit a pull request in your repository.
+*Mostafa Ali*
