@@ -1,0 +1,929 @@
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\appsettings.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.runtime.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.endpoints.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.exe
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.deps.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.runtimeconfig.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Pharmacy.pdb
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Humanizer.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Formats.Asn1.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Text.Json.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfo.cs
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cache
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cs
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\scopedcss\bundle\Pharmacy.styles.css
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\scopedcss\projectbundle\Pharmacy.bundle.scp.css
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\5k5mp1sfev-b9sayid5wm.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\fa7qskl1rv-61n19gt1b8.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\da22v29bsv-xtxxf3hu2r.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\kcydf58su4-bqjiyaj88i.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\7zikz5oyzu-c2jlpeoesf.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\a54j0igm9o-erw9l3u2r3.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\h7fzjn2ioz-aexeepp0ev.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\h54xaqe7ne-d7shbmvgxk.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\xg29pexiux-ausgxo2sd3.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\pz19z94v4l-k8d9w2qqmf.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\lkek4bi3x3-cosvhxvwiu.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\3xn6755jp6-ub07r2b239.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\67gt8w61za-fvhpjtyr6v.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\7sx250s7am-b7pk76d08c.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\i7r9j69kvs-fsbi9cje9m.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\bj6v1um2mg-rzd6atqjts.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\utrr9d52uy-ee0r1s7dh0.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\qavp4lrbxc-dxx9fxp4il.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\o7eb0py65q-jd9uben2k1.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\cihjhp6x14-khv3u5hwcm.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\q2yzf8pgoe-r4e9w2rdcm.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\xxxh6tqvhb-lcd1t2u6c8.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\nm28eie4ja-c2oey78nd0.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\44mgf3tw5t-tdbxkamptv.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\q6ems5b94j-j5mq2jizvt.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\d4j39og09o-06098lyss8.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\5q311tr4xu-nvvlpmu67g.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\g4hxdov15v-s35ty4nyc5.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\lfqlhihhgk-pj5nd1wqec.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\9lqh2vwdkc-46ein0sx1k.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\o81mux4w7h-v0zj4ognzu.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\wod0ux2etc-37tfw0ft22.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\368t8qv8ds-hrwsygsryq.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\o6lq5zvttp-pk9g2wxc8p.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\myou03omee-ft3s53vfgj.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\vy0cz42s8g-6cfz1n2cew.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\wbwpyw0i20-6pdc2jztkx.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\i8ce53gi1d-493y06b0oq.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\zo70m4xh4v-iovd86k7lj.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\mb1eqj3rdq-vr1egmr9el.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\igxj7vxl34-kbrnm935zg.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\tbtuqvrqd5-jj8uyg4cgr.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\9keabtg5o1-y7v9cxd14o.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\e2zl25auvv-notf2xhcfb.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\sbwspt5zel-h1s4sie4z3.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\v3nrqalm4y-63fj8s7r0e.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\b6j83am0po-0j3bgjxly4.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\1iws3rsnpo-47otxtyo56.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\k5w2q2haba-4v8eqarkd7.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\sl9ojyufkr-356vix0kms.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\yfkf46gmsu-83jwlth58m.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\bqv426g664-mrlpezrjn3.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\7lk8o4zgma-lzl9nlhx6b.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\dsasytji2o-ag7o75518u.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\6nqg63els9-x0q3zqp4vz.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\t6rw3h0oq1-0i3buxo5is.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\ji8dz6s8ut-o1o13a6vjx.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\fp27rhbx4w-ttgo8qnofa.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\6wg4nfej5v-2z0ns9nrw6.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\f1yj0c4hnc-muycvpuwrr.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\5xqxn9rxr9-87fc7y1x7t.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\r2woywxiz7-mlv21k5csn.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\ai41wmv8j0-xwbfhnww8l.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\compressed\njri0kxxvz-xwbfhnww8l.gz
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.Up2Date
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\refint\Pharmacy.dll
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.pdb
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\Pharmacy.genruntimeconfig.cache
+C:\Users\USER\Desktop\Pharmacy\Pharmacy\obj\Debug\net9.0\ref\Pharmacy.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\appsettings.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.endpoints.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.runtime.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.exe
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.deps.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.runtimeconfig.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.pdb
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Azure.Core.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Azure.Identity.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Humanizer.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Mono.TextTemplating.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.ClientModel.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.CodeDom.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.Convention.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.Hosting.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.Runtime.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.TypedParts.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Drawing.Common.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Memory.Data.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Runtime.Caching.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Security.Permissions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Windows.Extensions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfo.cs
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cache
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cs
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\scopedcss\bundle\Pharmacy.styles.css
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\scopedcss\projectbundle\Pharmacy.bundle.scp.css
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\5k5mp1sfev-b9sayid5wm.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\fa7qskl1rv-61n19gt1b8.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\da22v29bsv-xtxxf3hu2r.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\kcydf58su4-bqjiyaj88i.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\7zikz5oyzu-c2jlpeoesf.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\a54j0igm9o-erw9l3u2r3.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\h7fzjn2ioz-aexeepp0ev.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\h54xaqe7ne-d7shbmvgxk.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\xg29pexiux-ausgxo2sd3.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\pz19z94v4l-k8d9w2qqmf.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\lkek4bi3x3-cosvhxvwiu.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\3xn6755jp6-ub07r2b239.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\67gt8w61za-fvhpjtyr6v.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\7sx250s7am-b7pk76d08c.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\i7r9j69kvs-fsbi9cje9m.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\bj6v1um2mg-rzd6atqjts.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\utrr9d52uy-ee0r1s7dh0.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\qavp4lrbxc-dxx9fxp4il.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\o7eb0py65q-jd9uben2k1.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\cihjhp6x14-khv3u5hwcm.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\q2yzf8pgoe-r4e9w2rdcm.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\xxxh6tqvhb-lcd1t2u6c8.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\nm28eie4ja-c2oey78nd0.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\44mgf3tw5t-tdbxkamptv.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\q6ems5b94j-j5mq2jizvt.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\d4j39og09o-06098lyss8.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\5q311tr4xu-nvvlpmu67g.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\g4hxdov15v-s35ty4nyc5.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\lfqlhihhgk-pj5nd1wqec.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\9lqh2vwdkc-46ein0sx1k.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\o81mux4w7h-v0zj4ognzu.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\wod0ux2etc-37tfw0ft22.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\368t8qv8ds-hrwsygsryq.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\o6lq5zvttp-pk9g2wxc8p.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\myou03omee-ft3s53vfgj.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\vy0cz42s8g-6cfz1n2cew.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\wbwpyw0i20-6pdc2jztkx.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\i8ce53gi1d-493y06b0oq.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\zo70m4xh4v-iovd86k7lj.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\mb1eqj3rdq-vr1egmr9el.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\igxj7vxl34-kbrnm935zg.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\tbtuqvrqd5-jj8uyg4cgr.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\9keabtg5o1-y7v9cxd14o.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\e2zl25auvv-notf2xhcfb.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\sbwspt5zel-h1s4sie4z3.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\v3nrqalm4y-63fj8s7r0e.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\b6j83am0po-0j3bgjxly4.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\1iws3rsnpo-47otxtyo56.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\k5w2q2haba-4v8eqarkd7.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\sl9ojyufkr-356vix0kms.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\yfkf46gmsu-83jwlth58m.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\bqv426g664-mrlpezrjn3.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\7lk8o4zgma-lzl9nlhx6b.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\dsasytji2o-ag7o75518u.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\6nqg63els9-x0q3zqp4vz.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\t6rw3h0oq1-0i3buxo5is.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\ji8dz6s8ut-o1o13a6vjx.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\fp27rhbx4w-ttgo8qnofa.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\6wg4nfej5v-2z0ns9nrw6.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\f1yj0c4hnc-muycvpuwrr.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\5xqxn9rxr9-87fc7y1x7t.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\r2woywxiz7-mlv21k5csn.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\ai41wmv8j0-xwbfhnww8l.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\njri0kxxvz-xwbfhnww8l.gz
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.Up2Date
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\refint\Pharmacy.dll
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.pdb
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.genruntimeconfig.cache
+C:\Users\USER\Desktop\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\ref\Pharmacy.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\appsettings.Development.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\appsettings.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.endpoints.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.runtime.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.exe
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.deps.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.runtimeconfig.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Pharmacy.pdb
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Azure.Core.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Azure.Identity.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Humanizer.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\Mono.TextTemplating.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.ClientModel.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.CodeDom.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.Convention.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.Hosting.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.Runtime.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Composition.TypedParts.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Drawing.Common.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Memory.Data.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Runtime.Caching.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Security.Permissions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\System.Windows.Extensions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.AssemblyReference.cache
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rpswa.dswa.cache.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.GeneratedMSBuildEditorConfig.editorconfig
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfoInputs.cache
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfo.cs
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.CoreCompileInputs.cache
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.MvcApplicationPartsAssemblyInfo.cache
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cache
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cs
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\scopedcss\bundle\Pharmacy.styles.css
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\scopedcss\projectbundle\Pharmacy.bundle.scp.css
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\5k5mp1sfev-b9sayid5wm.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\fa7qskl1rv-61n19gt1b8.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\da22v29bsv-xtxxf3hu2r.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\kcydf58su4-bqjiyaj88i.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\7zikz5oyzu-c2jlpeoesf.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\a54j0igm9o-erw9l3u2r3.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\h7fzjn2ioz-aexeepp0ev.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\h54xaqe7ne-d7shbmvgxk.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\xg29pexiux-ausgxo2sd3.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\pz19z94v4l-k8d9w2qqmf.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\lkek4bi3x3-cosvhxvwiu.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\3xn6755jp6-ub07r2b239.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\67gt8w61za-fvhpjtyr6v.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\7sx250s7am-b7pk76d08c.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\i7r9j69kvs-fsbi9cje9m.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\bj6v1um2mg-rzd6atqjts.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\utrr9d52uy-ee0r1s7dh0.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\qavp4lrbxc-dxx9fxp4il.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\o7eb0py65q-jd9uben2k1.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\cihjhp6x14-khv3u5hwcm.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\q2yzf8pgoe-r4e9w2rdcm.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\xxxh6tqvhb-lcd1t2u6c8.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\nm28eie4ja-c2oey78nd0.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\44mgf3tw5t-tdbxkamptv.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\q6ems5b94j-j5mq2jizvt.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\d4j39og09o-06098lyss8.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\5q311tr4xu-nvvlpmu67g.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\g4hxdov15v-s35ty4nyc5.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\lfqlhihhgk-pj5nd1wqec.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\9lqh2vwdkc-46ein0sx1k.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\o81mux4w7h-v0zj4ognzu.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\wod0ux2etc-37tfw0ft22.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\368t8qv8ds-hrwsygsryq.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\o6lq5zvttp-pk9g2wxc8p.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\myou03omee-ft3s53vfgj.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\vy0cz42s8g-6cfz1n2cew.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\wbwpyw0i20-6pdc2jztkx.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\i8ce53gi1d-493y06b0oq.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\zo70m4xh4v-iovd86k7lj.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\mb1eqj3rdq-vr1egmr9el.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\igxj7vxl34-kbrnm935zg.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\tbtuqvrqd5-jj8uyg4cgr.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\9keabtg5o1-y7v9cxd14o.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\e2zl25auvv-notf2xhcfb.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\sbwspt5zel-h1s4sie4z3.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\v3nrqalm4y-63fj8s7r0e.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\b6j83am0po-0j3bgjxly4.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\1iws3rsnpo-47otxtyo56.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\k5w2q2haba-4v8eqarkd7.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\sl9ojyufkr-356vix0kms.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\yfkf46gmsu-83jwlth58m.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\bqv426g664-mrlpezrjn3.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\7lk8o4zgma-lzl9nlhx6b.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\dsasytji2o-ag7o75518u.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\6nqg63els9-x0q3zqp4vz.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\t6rw3h0oq1-0i3buxo5is.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\ji8dz6s8ut-o1o13a6vjx.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\fp27rhbx4w-ttgo8qnofa.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\6wg4nfej5v-2z0ns9nrw6.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\f1yj0c4hnc-muycvpuwrr.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\5xqxn9rxr9-87fc7y1x7t.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\r2woywxiz7-mlv21k5csn.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\ai41wmv8j0-xwbfhnww8l.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\compressed\njri0kxxvz-xwbfhnww8l.gz
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json.cache
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.development.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.Up2Date
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\refint\Pharmacy.dll
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.pdb
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\Pharmacy.genruntimeconfig.cache
+F:\ITI .NET\ITI .NET\Pharmacy(2)\Pharmacy\obj\Debug\net9.0\ref\Pharmacy.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.AssemblyReference.cache
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfoInputs.cache
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.AssemblyInfo.cs
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.CoreCompileInputs.cache
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.MvcApplicationPartsAssemblyInfo.cache
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cache
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.RazorAssemblyInfo.cs
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\refint\Pharmacy.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.pdb
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\appsettings.Development.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\appsettings.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.endpoints.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Pharmacy.staticwebassets.runtime.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Pharmacy.exe
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Pharmacy.deps.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Pharmacy.runtimeconfig.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Pharmacy.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Pharmacy.pdb
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Azure.Core.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Azure.Identity.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Humanizer.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.ClientModel.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.CodeDom.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\scopedcss\bundle\Pharmacy.styles.css
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\scopedcss\projectbundle\Pharmacy.bundle.scp.css
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\5k5mp1sfev-b9sayid5wm.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\fa7qskl1rv-61n19gt1b8.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\da22v29bsv-xtxxf3hu2r.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\kcydf58su4-bqjiyaj88i.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\7zikz5oyzu-c2jlpeoesf.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\a54j0igm9o-erw9l3u2r3.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\h7fzjn2ioz-aexeepp0ev.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\h54xaqe7ne-d7shbmvgxk.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\xg29pexiux-ausgxo2sd3.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\pz19z94v4l-k8d9w2qqmf.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\lkek4bi3x3-cosvhxvwiu.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\3xn6755jp6-ub07r2b239.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\67gt8w61za-fvhpjtyr6v.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\7sx250s7am-b7pk76d08c.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\i7r9j69kvs-fsbi9cje9m.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\bj6v1um2mg-rzd6atqjts.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\utrr9d52uy-ee0r1s7dh0.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\qavp4lrbxc-dxx9fxp4il.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\o7eb0py65q-jd9uben2k1.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\cihjhp6x14-khv3u5hwcm.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\q2yzf8pgoe-r4e9w2rdcm.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\xxxh6tqvhb-lcd1t2u6c8.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\nm28eie4ja-c2oey78nd0.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\44mgf3tw5t-tdbxkamptv.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\q6ems5b94j-j5mq2jizvt.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\d4j39og09o-06098lyss8.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\5q311tr4xu-nvvlpmu67g.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\g4hxdov15v-s35ty4nyc5.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\lfqlhihhgk-pj5nd1wqec.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\9lqh2vwdkc-46ein0sx1k.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\o81mux4w7h-v0zj4ognzu.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\wod0ux2etc-37tfw0ft22.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\368t8qv8ds-hrwsygsryq.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\o6lq5zvttp-pk9g2wxc8p.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\myou03omee-ft3s53vfgj.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\vy0cz42s8g-6cfz1n2cew.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\wbwpyw0i20-6pdc2jztkx.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\i8ce53gi1d-493y06b0oq.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\zo70m4xh4v-iovd86k7lj.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\mb1eqj3rdq-vr1egmr9el.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\igxj7vxl34-kbrnm935zg.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\tbtuqvrqd5-jj8uyg4cgr.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\9keabtg5o1-y7v9cxd14o.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\e2zl25auvv-notf2xhcfb.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\sbwspt5zel-h1s4sie4z3.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\v3nrqalm4y-63fj8s7r0e.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\b6j83am0po-0j3bgjxly4.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\1iws3rsnpo-47otxtyo56.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\k5w2q2haba-4v8eqarkd7.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\sl9ojyufkr-356vix0kms.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\yfkf46gmsu-83jwlth58m.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\bqv426g664-mrlpezrjn3.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\7lk8o4zgma-lzl9nlhx6b.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\dsasytji2o-ag7o75518u.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\6nqg63els9-x0q3zqp4vz.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\t6rw3h0oq1-0i3buxo5is.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\ji8dz6s8ut-o1o13a6vjx.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\fp27rhbx4w-ttgo8qnofa.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\6wg4nfej5v-2z0ns9nrw6.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\f1yj0c4hnc-muycvpuwrr.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\5xqxn9rxr9-87fc7y1x7t.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\r2woywxiz7-mlv21k5csn.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\ai41wmv8j0-xwbfhnww8l.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\njri0kxxvz-xwbfhnww8l.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\staticwebassets.development.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.csproj.Up2Date
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\Pharmacy.genruntimeconfig.cache
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\ref\Pharmacy.dll
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\pnr8whi70q-0zjabyosvh.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\e92006z643-ffei6uygwj.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\0zly0ehumf-e2ce8auvnp.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\mkcmpjo0dy-2rh4620qgs.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\vpq67zu4ko-nhu9jhtgs0.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\dv511paatc-7mhwkbxd5j.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\9f20nl5cti-o11dgbr9mn.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\on3qd4ezqv-nefkqhp643.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\ded3cife9f-h15wp4b65y.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\b8p27zkxfx-0po6bvnzaz.gz
+D:\Projects\Pharmacy Mangment System\Pharmacy\obj\Debug\net9.0\compressed\peeqmzmemc-r1nktd1vu1.gz

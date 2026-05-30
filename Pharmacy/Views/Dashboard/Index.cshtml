@@ -1,0 +1,96 @@
+@{
+    Layout = "~/Views/Shared/_PosLayout.cshtml";
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="row g-3 mb-4">
+    <div class="col-md-6 col-xl-3">
+        <div class="stat-card">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <p class="text-muted mb-1">Today's Sales</p>
+                    <p class="stat-value" id="statTodaySales">—</p>
+                </div>
+                <div class="stat-icon primary"><i class="bi bi-currency-dollar"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-xl-3">
+        <div class="stat-card">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <p class="text-muted mb-1">Today's Revenue</p>
+                    <p class="stat-value" id="statTodayRevenue">—</p>
+                </div>
+                <div class="stat-icon info"><i class="bi bi-graph-up-arrow"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-xl-3">
+        <div class="stat-card">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <p class="text-muted mb-1">Total Products</p>
+                    <p class="stat-value" id="statTotalProducts">—</p>
+                </div>
+                <div class="stat-icon warning"><i class="bi bi-box-seam"></i></div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6 col-xl-3">
+        <div class="stat-card">
+            <div class="d-flex justify-content-between">
+                <div>
+                    <p class="text-muted mb-1">Low Stock Alerts</p>
+                    <p class="stat-value text-danger" id="statLowStock">—</p>
+                </div>
+                <div class="stat-icon danger"><i class="bi bi-exclamation-triangle"></i></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3">
+    <div class="col-lg-8">
+        <div class="card-panel mb-3">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span>Recent Orders</span>
+                <a asp-controller="Orders" asp-action="Index" class="btn btn-sm btn-outline-primary">View All</a>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-hover table-pos mb-0">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Date</th>
+                            <th>Cashier</th>
+                            <th>Total</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recentOrdersBody">
+                        <tr><td colspan="5" class="text-center py-4 text-muted">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="card-panel mb-3">
+            <div class="card-header">Low Stock Products</div>
+            <ul class="list-group list-group-flush" id="lowStockList">
+                <li class="list-group-item text-muted text-center">Loading...</li>
+            </ul>
+        </div>
+        <div class="card-panel">
+            <div class="card-header">Sales Chart (Last 7 Days)</div>
+            <div class="p-3">
+                <canvas id="salesChart" height="200"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/dashboard.js" asp-append-version="true"></script>
+}

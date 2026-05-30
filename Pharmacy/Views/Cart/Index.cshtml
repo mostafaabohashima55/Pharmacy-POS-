@@ -1,0 +1,65 @@
+@model List<Pharmacy.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Your Cart";
+    decimal grandTotal = Model?.Sum(item => (item.Product?.Price ?? 0) * item.Quantity) ?? 0;
+}
+
+<h2 class="text-center my-4">Shopping Cart</h2>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger text-center">@TempData["Error"]</div>
+}
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info text-center">
+        Your cart is empty.
+    </div>
+}
+else
+{
+    <table class="table table-bordered text-center align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>Product</th>
+                <th>Quantity</th>
+                <th>Price</th>
+                <th>Total</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                var unitPrice = item.Product?.Price ?? 0;
+                <tr>
+                    <td>@(item.Product?.Name ?? "Unknown")</td>
+                    <td>
+                        <div class="d-flex justify-content-center align-items-center" style="gap:5px;">
+                            <a asp-action="DecreaseQuantity" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">-</a>
+                            <span>@item.Quantity</span>
+                            <a asp-action="IncreaseQuantity" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">+</a>
+                        </div>
+                    </td>
+                    <td>@(unitPrice.ToString("0.00")) EGP</td>
+                    <td>@((unitPrice * item.Quantity).ToString("0.00")) EGP</td>
+                    <td>
+                        <a asp-action="Remove" asp-route-id="@item.Id" class="btn btn-sm btn-danger">
+                            Remove
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <h4 class="text-end pe-4">
+        Grand Total: <span class="text-success">@grandTotal.ToString("0.00") EGP</span>
+    </h4>
+
+    <div class="text-end">
+        <a asp-action="Checkout" class="btn btn-success">Proceed to Checkout</a>
+    </div>
+}

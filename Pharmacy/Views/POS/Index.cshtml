@@ -1,0 +1,79 @@
+@{
+    Layout = "~/Views/Shared/_PosLayout.cshtml";
+    ViewData["Title"] = "Point of Sale";
+}
+
+<div class="pos-screen">
+    <div class="pos-products-panel">
+        <div class="card-panel p-3">
+            <div class="row g-2 align-items-center">
+                <div class="col-md-8">
+                    <div class="pos-search">
+                        <i class="bi bi-search"></i>
+                        <input type="text" id="productSearch" class="form-control" placeholder="Search products by name..." autocomplete="off" />
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <select id="categoryFilter" class="form-select">
+                        <option value="">All Categories</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        <div class="product-grid" id="productGrid">
+            <div class="empty-state w-100">
+                <i class="bi bi-hourglass-split d-block"></i>
+                <p>Loading products...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="pos-cart-panel">
+        <div class="cart-header">
+            <h5 class="mb-0"><i class="bi bi-cart3"></i> Current Order</h5>
+            <button class="btn btn-sm btn-outline-danger" id="clearCartBtn" title="Clear cart" disabled>
+                <i class="bi bi-trash"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-state">
+                <i class="bi bi-cart d-block"></i>
+                <p>Cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <span id="cartTotal">0.00 EGP</span>
+            </div>
+            <button class="btn btn-pos-primary w-100 btn-lg" id="checkoutBtn" disabled>
+                <i class="bi bi-credit-card"></i> Checkout
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="checkoutModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Confirm Checkout</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <p>Complete this sale for <strong id="checkoutTotal">0.00 EGP</strong>?</p>
+                <p class="text-muted small mb-0">Stock will be reduced automatically upon confirmation.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-pos-primary" id="confirmCheckoutBtn">
+                    <i class="bi bi-check-lg"></i> Complete Sale
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/pos.js" asp-append-version="true"></script>
+}

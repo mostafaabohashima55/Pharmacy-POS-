@@ -1,0 +1,83 @@
+@{
+    Layout = "~/Views/Shared/_PosLayout.cshtml";
+    ViewData["Title"] = "Purchases";
+}
+
+<ul class="nav nav-tabs mb-3" role="tablist">
+    <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#historyTab">Purchase History</button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#createTab">New Purchase</button>
+    </li>
+</ul>
+
+<div class="tab-content">
+    <div class="tab-pane fade show active" id="historyTab">
+        <div class="card-panel">
+            <div class="table-responsive">
+                <table class="table table-hover table-pos mb-0">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Date</th>
+                            <th>Supplier</th>
+                            <th>Total Cost</th>
+                            <th>Items</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="purchasesTableBody">
+                        <tr><td colspan="6" class="text-center py-4">Loading...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="tab-pane fade" id="createTab">
+        <div class="card-panel p-3">
+            <form id="purchaseForm">
+                <div class="row g-3 mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label">Supplier *</label>
+                        <select class="form-select" id="purchaseSupplierId" required></select>
+                    </div>
+                </div>
+                <h6>Purchase Lines</h6>
+                <div id="purchaseLines"></div>
+                <button type="button" class="btn btn-outline-primary btn-sm mt-2" id="addLineBtn">
+                    <i class="bi bi-plus"></i> Add Line
+                </button>
+                <hr />
+                <div class="d-flex justify-content-between align-items-center">
+                    <strong>Estimated Total: <span id="purchaseTotal">0.00 EGP</span></strong>
+                    <button type="submit" class="btn btn-pos-primary">
+                        <i class="bi bi-check-lg"></i> Create Purchase
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="purchaseDetailModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="purchaseDetailTitle">Purchase Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="purchaseDetailBody">
+                <p class="text-muted text-center py-4">Loading...</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/purchases.js" asp-append-version="true"></script>
+}
